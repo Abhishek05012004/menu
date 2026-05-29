@@ -1,0 +1,396 @@
+{
+  "restaurants": [
+    {
+      "id": "saffron-heritage",
+      "name": "The Saffron Heritage",
+      "tagline": "A Royal Journey of Indian Flavors",
+      "description": "Experience the rich culinary heritage of India at Saffron Heritage. From the spice markets of Old Delhi to the coastal flavors of Kerala, we bring you an authentic royal dining experience.",
+      "logo": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&q=80&w=200&h=200",
+      "banner": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&q=80&w=2000",
+      "location": "Indiranagar, Bangalore",
+      "timing": "12:00 PM - 11:30 PM",
+      "phone": "+91 80 4123 4567",
+      "featured_recommendation": {
+        "title": "Saffron Special",
+        "description": "Our signature Paneer Butter Masala is a crowd favorite and never disappoints!",
+        "action": {
+          "category": "mains",
+          "dietary": "Veg"
+        }
+      },
+      "theme": {
+        "primary": "#d97706",
+        "secondary": "#1a1a1a",
+        "accent": "#f5f5f5"
+      },
+      "categories": [
+        {
+          "id": "starters",
+          "name": "Tandoori Starters",
+          "items": [
+            {
+              "id": "s1",
+              "name": "Paneer Tikka Angare",
+              "price": 345,
+              "description": "Fresh cottage cheese marinated in spiced yogurt and grilled in a clay oven.",
+              "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&q=80&w=600",
+              "dietary": [
+                "Vegetarian"
+              ],
+              "special": true
+            },
+            {
+              "id": "s2",
+              "name": "Hara Bhara Kebab",
+              "price": 280,
+              "description": "Spiced spinach and green pea patties, shallow fried to perfection.",
+              "image": "https://media.istockphoto.com/id/1049733594/photo/hara-bhara-kebab.webp?a=1&b=1&s=612x612&w=0&k=20&c=DVfNEDwuzGIqnJX03ga_Tn5_cLfS1phfJ41DkNhXflY=",
+              "dietary": [
+                "Vegetarian",
+                "Vegan"
+              ]
+            },
+            {
+              "id": "s3",
+              "name": "Chicken Malai Tikka",
+              "price": 420,
+              "description": "Succulent chicken chunks marinated in cream, cheese, and mild spices.",
+              "image": "https://images.unsplash.com/photo-1606471191009-63994c53433b?auto=format&fit=crop&q=80&w=600",
+              "dietary": [
+                "Non-Vegetarian"
+              ]
+            },
+            {
+              "id": "s4",
+              "name": "Mutton Seekh Kebab",
+              "price": 480,
+              "description": "Minced mutton infused with aromatic spices and herbs, skewered and grilled.",
+              "image": "https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TXV0dG9uJTIwU2Vla2glMjBLZWJhYnxlbnwwfHwwfHx8MA%3D%3D",
+              "dietary": [
+                "Non-Vegetarian"
+              ]
+            },
+            {
+              "id": "s5",
+              "name": "Fish Amritsari",
+              "price": 450,
+              "description": "Batter-fried fish flavored with carom seeds and traditional Punjab spices.",
+              "image": "https://images.unsplash.com/photo-1626253836448-e2376678c191?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8RmlzaCUyMEFtcml0c2FyaXxlbnwwfHwwfHx8MA%3D%3D",
+              "dietary": [
+                "Non-Vegetarian"
+              ]
+            },
+            {
+              "id": "s6",
+              "name": "Bharwan Mushrooms",
+              "price": 325,
+              "description": "Cheese-filled mushrooms marinated in tandoori spices and grilled.",
+              "image": "https://media.istockphoto.com/id/816774468/photo/tandoori-mushroom.webp?a=1&b=1&s=612x612&w=0&k=20&c=vojIgVzeh-xaTTf28cki2v9udO8iKDldmQYX1040DF0=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mains",
+          "name": "Royal Main Course",
+          "items": [
+            {
+              "id": "m1",
+              "name": "Butter Chicken Deluxe",
+              "price": 495,
+              "description": "The quintessential Indian delicacy - tender chicken in a creamy tomato gravy.",
+              "image": "https://media.istockphoto.com/id/636189146/photo/butter-chicken.webp?a=1&b=1&s=612x612&w=0&k=20&c=vjgo1A7NcuKEwXbcbEC3edAs4TeMiEGuKzgP87um_N0=",
+              "dietary": [
+                "Non-Vegetarian"
+              ],
+              "special": true
+            },
+            {
+              "id": "m2",
+              "name": "Dal Makhani Heritage",
+              "price": 380,
+              "description": "Black lentils slow-cooked overnight with cream and butter.",
+              "image": "https://images.unsplash.com/photo-1680359873943-fe4eeafcd9b8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fERhbCUyME1ha2hhbml8ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "m3",
+              "name": "Paneer Butter Masala",
+              "price": 425,
+              "description": "Chunks of paneer in a rich, buttery, and slightly sweet tomato-based gravy.",
+              "image": "https://images.unsplash.com/photo-1708793873401-e8c6c153b76a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFBhbmVlciUyMEJ1dHRlciUyME1hc2FsYXxlbnwwfHwwfHx8MA%3D%3D",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "m4",
+              "name": "Rogan Josh Kashmiri",
+              "price": 540,
+              "description": "Authentic Kashmiri style slow-cooked mutton in red gravy.",
+              "image": "https://images.unsplash.com/photo-1708782344071-c5382e27ef3e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Um9nYW4lMjBKb3NoJTIwS2FzaG1pcml8ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Non-Vegetarian"
+              ]
+            },
+            {
+              "id": "m5",
+              "name": "Malai Kofta",
+              "price": 445,
+              "description": "Soft paneer and potato dumplings in a rich cashew-based white gravy.",
+              "image": "https://media.istockphoto.com/id/1219174099/photo/malai-kofta-curry-in-black-bowl-at-dark-slate-background-malai-kofta-is-indian-cuisine-dish.webp?a=1&b=1&s=612x612&w=0&k=20&c=PXv_R-C-2ieZ0CmxgX4uBmKITaWGSY_2mJLCaxqiHcc=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "breads",
+          "name": "Tandoori Breads",
+          "items": [
+            {
+              "id": "b1",
+              "name": "Butter Naan",
+              "price": 60,
+              "description": "Soft leavened bread baked in a tandoor and brushed with butter.",
+              "image": "https://images.unsplash.com/photo-1559561724-4ea348cd867f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8QnV0dGVyJTIwTmFhbnxlbnwwfHwwfHx8MA%3D%3D",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "b2",
+              "name": "Garlic Naan",
+              "price": 80,
+              "description": "Classic naan infused with fresh garlic and cilantro.",
+              "image": "https://images.unsplash.com/photo-1583057341912-a0df64b8da4d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fEJ1dHRlciUyME5hYW58ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "b3",
+              "name": "Laccha Paratha",
+              "price": 75,
+              "description": "Multi-layered flaky whole wheat bread.",
+              "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fEJ1dHRlciUyME5hYW58ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "b4",
+              "name": "Missi Roti",
+              "price": 65,
+              "description": "Gram flour bread flavored with onion and green chilies.",
+              "image": "https://media.istockphoto.com/id/898273142/photo/assorted-indian-bread-basket-includes-chapati-tandoori-roti-or-naan-paratha-kulcha-fulka-missi.webp?a=1&b=1&s=612x612&w=0&k=20&c=XekcdT3j5YiRs4RfYRPnOEjPYurZKqWpyblPKJSJaLM=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "desserts",
+          "name": "Sweet Indulgences",
+          "items": [
+            {
+              "id": "d1",
+              "name": "Gulab Jamun",
+              "price": 160,
+              "description": "Classic Indian dessert of fried dough balls soaked in sugar syrup.",
+              "image": "https://media.istockphoto.com/id/163064596/photo/gulab-jamun.webp?a=1&b=1&s=612x612&w=0&k=20&c=F_5_AgCdrsecO13W-wiuCZAwYZPBpN3UETTyYtQQlLM=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "d2",
+              "name": "Ras Malai",
+              "price": 180,
+              "description": "Soft cottage cheese dumplings in sweetened thick milk flavored with saffron.",
+              "image": "https://media.istockphoto.com/id/1312156074/photo/ras-malai-is-an-indian-dessert.webp?a=1&b=1&s=612x612&w=0&k=20&c=yBoi8twhCw4iobbRD0G81BkNtOautJ_SaNkRtlA8iI8=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "d3",
+              "name": "Moong Dal Halwa",
+              "price": 220,
+              "description": "Rich and delicious lentil dessert cooked with ghee and khoya.",
+              "image": "https://media.istockphoto.com/id/515672646/photo/indian-food-dessert-halwa.webp?a=1&b=1&s=612x612&w=0&k=20&c=axwKHZj9mfHh_nxWoGYp3k72nOKt8mG1ixApxaC9thA=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spice-coast",
+      "name": "The Spice Coast",
+      "tagline": "Tides of South Indian Flavors",
+      "description": "A coastal culinary escape inspired by the shores of Malabar and Konkan. Authentic seafood and coconut-infused delicacies await.",
+      "logo": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80&w=200&h=200",
+      "banner": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=2000",
+      "location": "Koramangala, Bangalore",
+      "timing": "11:30 AM - 11:00 PM",
+      "phone": "+91 80 9876 5432",
+      "featured_recommendation": {
+        "title": "Coastal Catch",
+        "description": "Get a taste of the ocean with our Malabar Fish Curry – authentic, tangy, and unforgettable!",
+        "action": {
+          "category": "mains-coast",
+          "dietary": "Non-Veg"
+        }
+      },
+      "theme": {
+        "primary": "#0369a1",
+        "secondary": "#0f172a",
+        "accent": "#f8fafc"
+      },
+      "categories": [
+        {
+          "id": "appetizers",
+          "name": "Coastal Appetizers",
+          "items": [
+            {
+              "id": "sc1",
+              "name": "Karwari Prawns Fry",
+              "price": 520,
+              "description": "Semolina-crusted prawns fried to golden perfection with coastal spices.",
+              "image": "https://media.istockphoto.com/id/1292615374/photo/delicious-spicy-prawns-fry-or-chemmeen-roast-or-shrimp-fry-served-on-a-white-ceramic-plate.webp?a=1&b=1&s=612x612&w=0&k=20&c=24U7V23eUb3johJmUzj4Y37gcXqNlUdJ9K5v_EFiPNk=",
+              "dietary": [
+                "Non-Vegetarian"
+              ],
+              "special": true
+            },
+            {
+              "id": "sc2",
+              "name": "Gunpowder Idli Bites",
+              "price": 240,
+              "description": "Mini idlis tossed in spicy podi and pure ghee.",
+              "image": "https://images.unsplash.com/photo-1657196118354-f25f29fe636d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8R3VucG93ZGVyJTIwSWRsaSUyMEJpdGVzfGVufDB8fDB8fHww",
+              "dietary": [
+                "Vegetarian",
+                "Vegan"
+              ]
+            },
+            {
+              "id": "sc3",
+              "name": "Mangalorean Chicken Sukka",
+              "price": 450,
+              "description": "A dry coastal favorite made with fresh coconut and hand-pounded spices.",
+              "image": "https://plus.unsplash.com/premium_photo-1723708871094-2c02cf5f5394?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWFuZ2Fsb3JlYW4lMjBDaGlja2VuJTIwU3Vra2F8ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Non-Vegetarian"
+              ]
+            },
+            {
+              "id": "sc4",
+              "name": "Gobi 65 Coast Style",
+              "price": 280,
+              "description": "Crispy cauliflower florets tempered with curry leaves and mustard.",
+              "image": "https://media.istockphoto.com/id/1494080995/photo/chicken-65-dry-in-plate-on-wooden-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=5TOGeiIG1Um4zL-XL02bXGVHii4-1HNk97T3mQHqDnc=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mains-coast",
+          "name": "Main Tides",
+          "items": [
+            {
+              "id": "cm1",
+              "name": "Malabar Fish Curry",
+              "price": 580,
+              "description": "Seer fish simmered in a tangy coconut gravy with kokum.",
+              "image": "https://images.unsplash.com/photo-1626508035297-0cd27c397d67?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8RmlzaCUyMEN1cnJ5fGVufDB8fDB8fHww",
+              "dietary": [
+                "Non-Vegetarian"
+              ],
+              "special": true
+            },
+            {
+              "id": "cm2",
+              "name": "Avial Supreme",
+              "price": 360,
+              "description": "Traditional Kerala-style mixed vegetable stew with coconut and yogurt.",
+              "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8RmlzaCUyMEN1cnJ5fGVufDB8fDB8fHww",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "cm3",
+              "name": "Chicken Chettinad",
+              "price": 490,
+              "description": "A spicy jewel from Tamil Nadu cooked with roasted spices and peppercorns.",
+              "image": "https://images.unsplash.com/photo-1710091692253-a31df7ba2a6d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fENoaWNrZW4lMjBDaGV0dGluYWR8ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Non-Vegetarian"
+              ]
+            },
+            {
+              "id": "cm4",
+              "name": "Veg Moilee",
+              "price": 380,
+              "description": "A mild and creamy stew of mixed vegetables in light coconut milk.",
+              "image": "https://media.istockphoto.com/id/1412382737/photo/mix-vegetable-kurma-indian-recipe.webp?a=1&b=1&s=612x612&w=0&k=20&c=t6_X1U2YJdybxhpyfwacM6Ard6xELTCphev1Q7O66rc=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "breads-coast",
+          "name": "Coastal Breads",
+          "items": [
+            {
+              "id": "cb1",
+              "name": "Malabar Parotta",
+              "price": 60,
+              "description": "Multi-layered flaky bread made with refined flour.",
+              "image": "https://media.istockphoto.com/id/2272330929/photo/kerala-porotta-known-as-paratha-or-parotta.webp?a=1&b=1&s=612x612&w=0&k=20&c=3omwOfWcJP_M-9jgJmwcI6cE5vJzQnfVHCBrXiER13w=",
+              "dietary": [
+                "Vegetarian"
+              ]
+            },
+            {
+              "id": "cb2",
+              "name": "Appam (Set of 2)",
+              "price": 90,
+              "description": "Fermented rice and coconut milk pancakes with soft centers.",
+              "image": "https://images.unsplash.com/photo-1646398123647-695431536f7c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8QXBwYW18ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Vegetarian",
+                "Vegan"
+              ]
+            },
+            {
+              "id": "cb3",
+              "name": "Neer Dosa",
+              "price": 85,
+              "description": "Paper-thin rice crepes, a specialty from Mangalore.",
+              "image": "https://plus.unsplash.com/premium_photo-1695297516748-70b4932c06d7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8TmVlciUyMERvc2F8ZW58MHx8MHx8fDA%3D",
+              "dietary": [
+                "Vegetarian",
+                "Vegan"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
