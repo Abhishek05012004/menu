@@ -4,9 +4,9 @@ import { motion } from 'framer-motion';
 const MenuCategoryTabs = ({ categories, activeCategory, setActiveCategory }) => {
   return (
     <div className="sticky top-0 z-40 w-full pt-4 pb-4 px-6 mb-12">
-      <div className="max-w-2xl mx-auto">
+      <div className="w-fit max-w-full md:max-w-3xl lg:max-w-4xl mx-auto">
         <div className="bg-white/80 backdrop-blur-2xl border border-slate-200/50 py-2 px-4 rounded-[32px] shadow-[0_8px_40px_rgba(0,0,0,0.06)]">
-          <div className="flex items-center gap-1 justify-start md:justify-center overflow-x-auto thin-scrollbar pb-1">
+          <div className="flex items-center gap-1 justify-start md:justify-center overflow-x-auto md:overflow-x-hidden thin-scrollbar pb-1">
             {categories.map((category) => {
               const isActive = activeCategory === category.id;
               return (
